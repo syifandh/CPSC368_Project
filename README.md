@@ -63,7 +63,7 @@ The MongoDB loader uses the same cleaned data in CSV form and expects correspond
 - **`4_Using MongoDB.pdf`**  
   Contains the Phase 4 requirements for MongoDB schema design, query implementation, and visualizations.
 
-- **`5_Research Paper.pdf`**  
+- **`CPSC 368_Group 14_Project_Research Paper.pdf`**  
   Contains the final paper requirements, including methodology, results, database comparison, and reflection.
 
 ## Database Design
